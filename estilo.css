@@ -1,0 +1,48 @@
+body {
+    background-color:#290410;
+    color: #f0f8ff;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-decoration-color: #000000;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    color:#ffffff;
+    text-align: center;
+}
+
+form {
+    width: 400px;
+    margin: 60px auto;
+    padding: 20px;
+    background-color: #5f1735;
+    border-radius: 10px;
+}
+
+
+label {
+    font-weight: bold;
+    display: block;
+    text-align: left;
+}
+
+input, textarea {
+    width: 95%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #a53b67;
+    border-radius: 5px;
+}
+
+.grupo-checkbox input {
+    width: 20px;
+}
+
+input[type="submit"] {
+    margin-top: 15px;
+    background-color: #a53b67;
+    color:#ccc;
+    border: none;
+    padding: 10px;
+}
